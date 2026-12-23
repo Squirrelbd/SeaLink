@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SeaLink by b-Trac — Connected Vessel Tracking & Maritime IoT Platform</title>
-  <meta name="description" content="Internal concept proposal for SeaLink by b-Trac: Connected vessel tracking, safety, satellite communication and maritime IoT platform for offshore deep-sea fishing fleets.">
+  <title>SeaLink — Connected Vessel Tracking & Maritime IoT Platform</title>
+  <meta name="description" content="SeaLink: Connected vessel tracking, safety, satellite communication, and maritime IoT platform for offshore deep-sea fishing fleets.">
   
   <!-- Google Fonts: Space Grotesk (Headlines), Inter (Body), JetBrains Mono (Telemetry) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -373,36 +373,6 @@
       color: var(--text-dim);
       letter-spacing: 0.06em;
       text-transform: uppercase;
-    }
-
-    .brand-divider {
-      height: 24px;
-      width: 1px;
-      background: rgba(0, 242, 255, 0.22);
-      margin: 0 0.35rem;
-    }
-
-    .powered-by-wrap {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 1px;
-    }
-
-    .powered-by-label {
-      font-family: var(--font-mono);
-      font-size: 0.52rem;
-      color: var(--text-dim);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      line-height: 1;
-    }
-
-    .powered-by-logo {
-      height: 18px;
-      width: auto;
-      object-fit: contain;
-      filter: drop-shadow(0 0 6px rgba(0, 87, 183, 0.45));
     }
 
     .nav-links {
@@ -1153,304 +1123,6 @@
         animation: none !important;
       }
     }
-
-    /* ==========================================================================
-       CONFIDENTIAL SECURITY GATEWAY & ZERO-KNOWLEDGE CYBER TERMINAL
-       ========================================================================== */
-    .security-gate-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 9999999;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: radial-gradient(circle at 50% 35%, #081938 0%, #030a18 55%, #01040a 100%);
-      padding: 1.5rem;
-      overflow-y: auto;
-      transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.4s ease;
-    }
-
-    .security-gate-backdrop.hidden-gate {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-
-    .security-terminal-card {
-      position: relative;
-      width: 100%;
-      max-width: 500px;
-      background: linear-gradient(160deg, rgba(8, 22, 48, 0.94) 0%, rgba(3, 10, 24, 0.98) 100%);
-      backdrop-filter: blur(28px);
-      -webkit-backdrop-filter: blur(28px);
-      border: 1px solid rgba(0, 242, 255, 0.3);
-      border-radius: 18px;
-      box-shadow: 0 0 60px rgba(0, 242, 255, 0.14), 0 30px 70px rgba(0, 0, 0, 0.92);
-      padding: 2.25rem;
-      color: var(--text-main);
-      overflow: hidden;
-    }
-
-    /* Tactical top ambient light sweep */
-    .security-terminal-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, #00f2ff, #00d2c4, transparent);
-      animation: scan-bar 3.5s infinite linear;
-    }
-
-    @keyframes scan-bar {
-      0% { transform: translateX(-100%); }
-      100% { transform: translateX(100%); }
-    }
-
-    .terminal-header {
-      margin-bottom: 1.5rem;
-      text-align: left;
-    }
-
-    .terminal-brand-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.15rem;
-      flex-wrap: wrap;
-    }
-
-    .terminal-logo {
-      height: 24px;
-      width: auto;
-      object-fit: contain;
-      filter: drop-shadow(0 0 6px rgba(0, 242, 255, 0.25));
-    }
-
-    .terminal-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      padding: 0.25rem 0.65rem;
-      background: rgba(239, 68, 68, 0.1);
-      border: 1px solid rgba(239, 68, 68, 0.35);
-      border-radius: 9999px;
-      font-family: var(--font-mono);
-      font-size: 0.66rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: #f87171;
-      text-transform: uppercase;
-    }
-
-    .terminal-title {
-      font-size: 1.38rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 0.35rem;
-      letter-spacing: -0.02em;
-    }
-
-    .terminal-subtitle {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      line-height: 1.45;
-    }
-
-    .gate-field-group {
-      margin-bottom: 1.15rem;
-    }
-
-    .gate-label {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--cyan-primary);
-      margin-bottom: 0.4rem;
-      letter-spacing: 0.03em;
-    }
-
-    .gate-label-badge {
-      font-size: 0.62rem;
-      color: var(--text-dim);
-      background: rgba(0, 242, 255, 0.06);
-      padding: 0.12rem 0.45rem;
-      border-radius: 4px;
-      border: 1px solid rgba(0, 242, 255, 0.16);
-      letter-spacing: 0.05em;
-    }
-
-    .gate-input-wrapper {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
-
-    .gate-input-icon {
-      position: absolute;
-      left: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: rgba(0, 242, 255, 0.65);
-      pointer-events: none;
-      z-index: 2;
-    }
-
-    .gate-input {
-      width: 100%;
-      height: 46px;
-      background: rgba(2, 6, 16, 0.75);
-      border: 1px solid rgba(0, 242, 255, 0.2);
-      border-radius: 10px;
-      padding: 0 1rem 0 2.75rem;
-      font-family: var(--font-mono);
-      font-size: 0.85rem;
-      color: #fff;
-      outline: none;
-      transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
-    }
-
-    .gate-input:focus {
-      border-color: var(--cyan-primary);
-      box-shadow: 0 0 18px rgba(0, 242, 255, 0.25), inset 0 0 10px rgba(0, 242, 255, 0.04);
-      background: rgba(3, 10, 24, 0.95);
-    }
-
-    .gate-input::placeholder {
-      color: #475569;
-      font-size: 0.8rem;
-    }
-
-    .gate-pwd-toggle {
-      position: absolute;
-      right: 12px;
-      background: none;
-      border: none;
-      color: var(--text-dim);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 4px;
-      transition: color 0.2s;
-    }
-
-    .gate-pwd-toggle:hover {
-      color: var(--cyan-primary);
-    }
-
-    .gate-field-hint {
-      font-size: 0.72rem;
-      color: var(--text-dim);
-      margin-top: 0.35rem;
-      line-height: 1.35;
-    }
-
-    .gate-terminal-screen {
-      background: #01040a;
-      border: 1px solid rgba(0, 242, 255, 0.18);
-      border-radius: 8px;
-      padding: 0.7rem 0.9rem;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      margin: 1.25rem 0;
-      color: #94a3b8;
-      min-height: 42px;
-      display: flex;
-      align-items: center;
-      box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.6);
-    }
-
-    .gate-terminal-screen .console-prompt {
-      color: var(--cyan-primary);
-      margin-right: 0.5rem;
-      font-weight: 700;
-    }
-
-    .gate-terminal-screen.status-error {
-      border-color: #ef4444;
-      background: rgba(239, 68, 68, 0.08);
-      color: #fca5a5;
-    }
-
-    .gate-terminal-screen.status-success {
-      border-color: #10b981;
-      background: rgba(16, 185, 129, 0.08);
-      color: #6ee7b7;
-    }
-
-    .gate-submit-btn {
-      width: 100%;
-      height: 48px;
-      background: linear-gradient(135deg, #00d2c4 0%, #00b4d8 50%, #0077b6 100%);
-      color: #030712;
-      border: none;
-      border-radius: 10px;
-      font-family: var(--font-heading);
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.6rem;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 18px rgba(0, 242, 255, 0.32);
-    }
-
-    .gate-submit-btn:hover:not(:disabled) {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 24px rgba(0, 242, 255, 0.48);
-      filter: brightness(1.08);
-    }
-
-    .gate-submit-btn:disabled {
-      opacity: 0.5;
-      cursor: not-allowed;
-      filter: grayscale(0.6);
-    }
-
-    .terminal-footer {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.6rem;
-      margin-top: 1.25rem;
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      color: var(--text-dim);
-    }
-
-    .card-shake {
-      animation: terminal-shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
-    }
-
-    @keyframes terminal-shake {
-      10%, 90% { transform: translate3d(-2px, 0, 0); }
-      20%, 80% { transform: translate3d(3px, 0, 0); }
-      30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
-      40%, 60% { transform: translate3d(4px, 0, 0); }
-    }
-
-    .nav-lock-btn {
-      color: #f87171 !important;
-      border-color: rgba(239, 68, 68, 0.35) !important;
-      background: rgba(239, 68, 68, 0.08) !important;
-      transition: all 0.25s ease;
-    }
-
-    .nav-lock-btn:hover {
-      background: rgba(239, 68, 68, 0.18) !important;
-      border-color: rgba(239, 68, 68, 0.65) !important;
-      color: #fca5a5 !important;
-      transform: translateY(-1px);
-    }
   </style>
 </head>
 <body id="top">
@@ -1502,97 +1174,8 @@
     }
   </script>
 
-  <!-- ==========================================================================
-       CONFIDENTIAL SECURITY GATEWAY & ZERO-KNOWLEDGE CYBER ACCESS TERMINAL
-       ========================================================================== -->
-  <div id="security-gate-container" class="security-gate-backdrop">
-    <div class="security-terminal-card">
-      
-      <!-- Terminal Header & Branding -->
-      <div class="terminal-header">
-        <div class="terminal-brand-row">
-          <img src="assets/btrac_solutions_logo_cropped.png" alt="b-Trac Solutions" class="terminal-logo">
-          <span class="terminal-badge">RESTRICTED // LEVEL-3 CLEARANCE</span>
-        </div>
-        <h2 class="terminal-title">SeaLink™ Platform Clearance</h2>
-        <p class="terminal-subtitle">Internal concept evaluation for deep-sea vessel tracking & maritime IoT. Authorized personnel verification required.</p>
-      </div>
-
-      <!-- Security Clearance Form -->
-      <form id="security-gate-form" onsubmit="handleSecuritySubmit(event)">
-        <!-- Field 1: Corporate Email -->
-        <div class="gate-field-group">
-          <label for="gate-email" class="gate-label">
-            <span>01. CORPORATE IDENTITY</span>
-            <span class="gate-label-badge" id="email-badge">AUTHORIZED PERSONNEL</span>
-          </label>
-          <div class="gate-input-wrapper">
-            <span class="gate-input-icon">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            </span>
-            <input type="email" id="gate-email" class="gate-input" placeholder="Enter corporate email address" required autocomplete="email">
-          </div>
-          <p class="gate-field-hint">Access is restricted exclusively to authorized organization accounts.</p>
-        </div>
-
-        <!-- Field 2: 1st Floor Wi-Fi SSID -->
-        <div class="gate-field-group">
-          <label for="gate-ssid" class="gate-label">
-            <span>02. INTERNAL CHALLENGE // 1ST FLOOR WI-FI NETWORK</span>
-            <span class="gate-label-badge">SSID</span>
-          </label>
-          <div class="gate-input-wrapper">
-            <span class="gate-input-icon">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-            </span>
-            <input type="text" id="gate-ssid" class="gate-input" placeholder="Enter 1st floor Wi-Fi SSID" required autocomplete="off">
-          </div>
-          <p class="gate-field-hint">Specify the wireless network name (SSID) deployed on the 1st floor office.</p>
-        </div>
-
-        <!-- Field 3: 1st Floor Wi-Fi Password -->
-        <div class="gate-field-group">
-          <label for="gate-password" class="gate-label">
-            <span>03. SECURITY KEY // 1ST FLOOR WI-FI PASSWORD</span>
-            <span class="gate-label-badge">ENCRYPTED</span>
-          </label>
-          <div class="gate-input-wrapper">
-            <span class="gate-input-icon">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
-            </span>
-            <input type="password" id="gate-password" class="gate-input" placeholder="Enter Wi-Fi security key" required autocomplete="off">
-            <button type="button" class="gate-pwd-toggle" onclick="toggleGatePassword()" aria-label="Toggle password visibility" id="pwd-toggle-btn">
-              <svg id="eye-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
-            </button>
-          </div>
-          <p class="gate-field-hint">Validated via Salted SHA-256 Web Cryptography. Plaintext is never transmitted or stored.</p>
-        </div>
-
-        <!-- Diagnostics Console Screen -->
-        <div class="gate-terminal-screen" id="gate-console">
-          <span class="console-prompt">&gt;</span>
-          <span id="gate-status-text">SECURE GATEWAY ARMED. AWAITING CREDENTIALS...</span>
-        </div>
-
-        <!-- Submit Button -->
-        <button type="submit" id="gate-submit-btn" class="gate-submit-btn">
-          <span id="gate-btn-icon" style="display: flex; align-items: center;">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </span>
-          <span id="gate-btn-text">AUTHENTICATE &amp; UNLOCK PRESENTATION</span>
-        </button>
-      </form>
-
-      <div class="terminal-footer">
-        <span>🛡️ Salted SHA-256 Zero-Knowledge Verification</span>
-        <span>•</span>
-        <span>b-Trac Solutions Ltd.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Main Application Wrapper (Restricted DOM) -->
-  <div id="sealink-app-root" style="display: none; opacity: 0; transition: opacity 0.5s ease-in-out;">
+  <!-- Main Application Wrapper -->
+  <div id="sealink-app-root">
 
   <!-- ==========================================================================
        NAVIGATION COMMAND BAR
@@ -1600,8 +1183,8 @@
   <header id="top-nav">
     <div class="nav-progress-bar" id="nav-progress"></div>
     <div class="nav-inner container-wide">
-      <a href="#top" class="nav-brand" onclick="playBeep(600, 0.05)" aria-label="SeaLink by b-Trac Home">
-        <img src="assets/sealink_logo.png" alt="SeaLink by b-Trac — Further Together at Sea" style="height: 38px; width: auto; object-fit: contain; mix-blend-mode: screen; filter: drop-shadow(0 0 6px rgba(0,242,255,0.15));">
+      <a href="#top" class="nav-brand" onclick="playBeep(600, 0.05)" aria-label="SeaLink Home">
+        <img src="assets/sealink_logo.png" alt="SeaLink — Further Together at Sea" style="height: 38px; width: auto; object-fit: contain; mix-blend-mode: screen; filter: drop-shadow(0 0 6px rgba(0,242,255,0.15));">
 
       </a>
 
@@ -1621,11 +1204,6 @@
 
       <!-- Executive & Pitch Controls -->
       <div class="nav-controls">
-
-        <!-- Session Lock Button (only lock button, no email shown) -->
-        <button id="auth-lock-btn" class="ctrl-toggle-btn nav-lock-btn" onclick="lockPortal()" title="Lock Session &amp; Secure Portal" style="display: none;" aria-label="Lock security gate">
-          🔒 Lock
-        </button>
 
         <button id="pres-mode-btn" class="ctrl-toggle-btn" onclick="togglePresentationMode()" title="Toggle presentation slides mode with keyboard arrow keys" aria-label="Toggle full-screen presentation mode">
           📽️ Presentation
@@ -1677,14 +1255,10 @@
           <div class="section-badge-wrapper" style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
             <div class="badge-pill">
               <span class="status-dot"></span>
-              <span>B-Trac Internal Concept Evaluation</span>
-            </div>
-            <div class="badge-pill" style="border-color: rgba(0, 87, 183, 0.55); background: rgba(0, 87, 183, 0.18); display: flex; align-items: center; gap: 0.5rem;">
-              <img src="assets/btrac_solutions_logo_cropped.png" alt="b-Trac Solutions" style="height: 14px; width: auto; object-fit: contain;">
-              <span style="color: #93c5fd; font-weight: 600;">Powered by B-Trac Solutions Ltd.</span>
+              <span>Independent Maritime IoT Platform</span>
             </div>
             <div class="badge-pill" style="border-color: rgba(56, 189, 248, 0.35);">
-              <span>Confidential Proposal • Sep 2026</span>
+              <span>Product Showcase • 2026</span>
             </div>
             <div class="badge-pill" style="border-color: rgba(16, 185, 129, 0.4); color: #34d399;">
               <span>🌊 Real Deep-Sea Fishing Operations</span>
@@ -1692,7 +1266,7 @@
           </div>
 
           <h1 style="font-size: clamp(2.8rem, 5vw, 4.2rem); font-weight: 800; line-height: 1.08; margin: 1.25rem 0;">
-            SeaLink <span style="font-size: 1.8rem; font-weight: 400; color: var(--text-dim); vertical-align: middle;">by</span> <span style="color: var(--cyan-primary);">b-Trac</span>
+            Sea<span style="color: var(--cyan-primary);">Link</span>
           </h1>
           
           <h2 style="font-size: clamp(1.3rem, 2.5vw, 1.85rem); font-weight: 600; color: var(--text-cyan); margin-bottom: 1.5rem; line-height: 1.3;">
@@ -1702,7 +1276,7 @@
           <p style="font-size: 1.15rem; line-height: 1.7; color: #cbd5e1; max-width: 680px; margin-bottom: 2rem;">
             Turn Bangladesh’s 30,000+ offshore fishing vessels into connected digital assets. Operating in deep waters 
             <strong>100–200+ km from the coast</strong> where cellular towers vanish, SeaLink combines 
-            <strong>B-Trac’s existing VTS infrastructure</strong> with Starlink satellite backhaul and locally engineered rugged IoT hardware.
+            <strong>a purpose-built maritime VTS cloud platform</strong> with Starlink satellite backhaul and locally engineered rugged IoT hardware.
           </p>
 
           <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.5rem;">
@@ -1814,7 +1388,7 @@
       <h2 class="section-title">The Market Opportunity at a Glance</h2>
       <p class="section-desc">
         Bangladesh’s maritime economy features tens of thousands of mechanized vessels traveling deep into the Bay of Bengal. 
-        SeaLink converts an existing terrestrial tracking infrastructure into an offshore recurring-revenue business.
+        SeaLink transforms offshore fishing vessels into connected, trackable digital assets with a scalable recurring-revenue model.
       </p>
 
       <!-- Key Metrics Counters -->
@@ -1892,7 +1466,7 @@
           <div style="flex: 1; min-width: 320px;">
             <div class="hud-label" style="color: var(--cyan-primary); margin-bottom: 0.5rem;">STRATEGIC FORMULA</div>
             <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight: 700; color: #fff; line-height: 1.35;">
-              Large Addressable Fleet <span style="color: var(--cyan-primary);">+</span> Limited Offshore Cellular Coverage <span style="color: var(--cyan-primary);">+</span> Existing B-Trac Platform <span style="color: #34d399;">= Immediate Adjacent-Market Opportunity</span>
+              Large Addressable Fleet <span style="color: var(--cyan-primary);">+</span> Limited Offshore Cellular Coverage <span style="color: var(--cyan-primary);">+</span> LEO Satellite &amp; Rugged Edge IoT <span style="color: #34d399;">= Immediate Deep-Sea Market Opportunity</span>
             </div>
           </div>
           <div>
@@ -2086,8 +1660,7 @@
       </div>
       <h2 class="section-title">Why Now? The Four Pillars Converging into SeaLink</h2>
       <p class="section-desc">
-        Most companies attempting maritime IoT must build hardware, cloud infrastructure, and sales networks from zero. 
-        B-Trac already possesses three of the four core pillars.
+        Four technological and market shifts have converged at the exact right moment to make deep-sea connected vessel operations commercially viable for the first time.
       </p>
 
       <!-- 4 Pillars Convergence Layout -->
@@ -2095,46 +1668,43 @@
         <div class="grid-4" style="position: relative; z-index: 10;">
           
           <div class="glass-card" style="padding: 2rem 1.5rem; border-top: 3px solid var(--cyan-primary);">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
-              <div style="font-size: 2rem;">🛰️</div>
-              <img src="assets/btrac_solutions_logo_cropped.png" alt="B-Trac Solutions" style="height: 24px; width: auto; object-fit: contain; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.5));">
-            </div>
-            <div class="hud-label" style="color: var(--cyan-primary);">PILLAR 01 • ASSET OWNED</div>
-            <h3 style="font-size: 1.3rem; margin: 0.5rem 0 0.75rem 0; color: #fff;">Existing B-Trac VTS Platform</h3>
+            <div style="font-size: 2rem; margin-bottom: 1rem;">🛰️</div>
+            <div class="hud-label" style="color: var(--cyan-primary);">PILLAR 01 • CLOUD &amp; VTS ENGINE</div>
+            <h3 style="font-size: 1.3rem; margin: 0.5rem 0 0.75rem 0; color: #fff;">Purpose-Built Maritime Cloud</h3>
             <p style="font-size: 0.88rem;">
-              Proven tracking backend, map visualization, account management, telemetry database, and alert engines are already deployed and battle-tested.
+              Cloud-native telemetry ingest, real-time nautical mapping, geofence automation, and multi-fleet alert engines designed for offshore operations.
             </p>
-            <div class="stat-sublabel" style="color: #34d399; margin-top: 1rem;">✓ Zero backend rebuild required</div>
+            <div class="stat-sublabel" style="color: #34d399; margin-top: 1rem;">✓ Scalable real-time maritime backend</div>
           </div>
 
           <div class="glass-card" style="padding: 2rem 1.5rem; border-top: 3px solid #38bdf8;">
             <div style="font-size: 2rem; margin-bottom: 1rem;">🌐</div>
-            <div class="hud-label" style="color: #38bdf8;">PILLAR 02 • SATELLITE ACCESS</div>
-            <h3 style="font-size: 1.3rem; margin: 0.5rem 0 0.75rem 0; color: #fff;">Starlink Capability in BD</h3>
+            <div class="hud-label" style="color: #38bdf8;">PILLAR 02 • SATELLITE BACKHAUL</div>
+            <h3 style="font-size: 1.3rem; margin: 0.5rem 0 0.75rem 0; color: #fff;">LEO Satellite Availability in BD</h3>
             <p style="font-size: 0.88rem;">
-              B-Trac's access and commercial capability with Starlink in Bangladesh enables high-speed low-latency satellite broadband beyond 12 NM.
+              Starlink’s commercial presence in Bangladesh enables affordable, high-speed, low-latency satellite broadband beyond 12 NM.
             </p>
             <div class="stat-sublabel" style="color: #34d399; margin-top: 1rem;">✓ Solves offshore backhaul bottleneck</div>
           </div>
 
           <div class="glass-card" style="padding: 2rem 1.5rem; border-top: 3px solid var(--amber-warn);">
             <div style="font-size: 2rem; margin-bottom: 1rem;">⚡</div>
-            <div class="hud-label" style="color: var(--amber-warn);">PILLAR 03 • CORE NEW BUILD</div>
-            <h3 style="font-size: 1.3rem; margin: 0.5rem 0 0.75rem 0; color: #fff;">Internal Embedded Engineering</h3>
+            <div class="hud-label" style="color: var(--amber-warn);">PILLAR 03 • EDGE HARDWARE</div>
+            <h3 style="font-size: 1.3rem; margin: 0.5rem 0 0.75rem 0; color: #fff;">Purpose-Built Marine Edge Device</h3>
             <p style="font-size: 0.88rem;">
-              In-house embedded hardware and firmware team capable of delivering the rugged Wi-Fi/GNSS edge tracker in an estimated 1–2 week prototype cycle.
+              Locally engineered rugged Wi-Fi/GNSS edge tracker built for harsh marine environments, erratic 12V generators, and 30-day offline flash buffering.
             </p>
-            <div class="stat-sublabel" style="color: var(--amber-warn); margin-top: 1rem;">⚡ The single new piece to build</div>
+            <div class="stat-sublabel" style="color: var(--amber-warn); margin-top: 1rem;">⚡ Rapid 1–2 week prototype cycle</div>
           </div>
 
           <div class="glass-card" style="padding: 2rem 1.5rem; border-top: 3px solid #a855f7;">
             <div style="font-size: 2rem; margin-bottom: 1rem;">💼</div>
-            <div class="hud-label" style="color: #a855f7;">PILLAR 04 • ASSET OWNED</div>
-            <h3 style="font-size: 1.3rem; margin: 0.5rem 0 0.75rem 0; color: #fff;">Existing Sales & Field Support</h3>
+            <div class="hud-label" style="color: #a855f7;">PILLAR 04 • MARKET READINESS</div>
+            <h3 style="font-size: 1.3rem; margin: 0.5rem 0 0.75rem 0; color: #fff;">Direct Coastal Distribution</h3>
             <p style="font-size: 0.88rem;">
-              National commercial sales force, technical installation expertise, and 24/7 customer support networks ready for commercial rollout.
+              Concentrated landing hubs in Chattogram, Cox’s Bazar, and Barguna enable demonstration-led adoption and localized marine installation support.
             </p>
-            <div class="stat-sublabel" style="color: #34d399; margin-top: 1rem;">✓ Established channel infrastructure</div>
+            <div class="stat-sublabel" style="color: #34d399; margin-top: 1rem;">✓ Concentrated coastal buyer clusters</div>
           </div>
 
         </div>
@@ -2146,11 +1716,10 @@
             <span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--cyan-primary); text-transform: uppercase;">THE CONVERGENCE RESULT</span>
           </div>
           <h3 style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-bottom: 1rem;">
-            SeaLink by b-Trac
+            SeaLink
           </h3>
           <p style="font-size: 1.15rem; color: #cbd5e1; max-width: 800px; margin: 0 auto; line-height: 1.6;">
-            “Most of the infrastructure already exists. The missing layer is the maritime edge device and product packaging. 
-            By connecting these four elements, B-Trac can open a completely new maritime market with low capital expenditure.”
+            “Offshore fleets have operated blind for decades. By uniting LEO satellite backhaul, ruggedized marine edge hardware, and a unified vessel cloud platform, SeaLink opens a massive underserved maritime market.”
           </p>
         </div>
       </div>
@@ -2193,7 +1762,7 @@
 
         <!-- Right: SeaLink Proposition -->
         <div class="glass-card" style="padding: 2.5rem; border-color: var(--cyan-primary); background: rgba(0, 242, 255, 0.04); box-shadow: var(--shadow-glow);">
-          <div class="hud-label" style="color: var(--cyan-primary); margin-bottom: 0.5rem;">SEALINK BY B-TRAC</div>
+          <div class="hud-label" style="color: var(--cyan-primary); margin-bottom: 0.5rem;">SEALINK PLATFORM</div>
           <h3 style="font-size: 1.75rem; color: #fff; margin-bottom: 1.5rem;">
             Simultaneously Answers:
           </h3>
@@ -2211,8 +1780,8 @@
       <!-- 8 USP Pillars Grid -->
       <div class="grid-4" style="margin-top: 2.5rem;">
         <div class="glass-card" style="padding: 1.5rem;">
-          <h4 style="color: var(--cyan-primary); margin-bottom: 0.5rem;">01. Existing B-Trac VTS</h4>
-          <p style="font-size: 0.85rem;">Leverages established cloud infrastructure, mapping, accounts and telemetry engines.</p>
+          <h4 style="color: var(--cyan-primary); margin-bottom: 0.5rem;">01. Unified Maritime VTS Cloud</h4>
+          <p style="font-size: 0.85rem;">Cloud-native tracking platform with nautical mapping, fleet accounts, trip logs, and automated alert engines.</p>
         </div>
 
         <div class="glass-card" style="padding: 1.5rem;">
@@ -2222,7 +1791,7 @@
 
         <div class="glass-card" style="padding: 1.5rem;">
           <h4 style="color: var(--cyan-primary); margin-bottom: 0.5rem;">03. Locally Engineered</h4>
-          <p style="font-size: 0.85rem;">Tracker designed and programmed by B-Trac’s internal embedded systems team in Dhaka.</p>
+          <p style="font-size: 0.85rem;">Tracker engineered and programmed locally for Bangladesh’s coastal marine conditions and vessel power systems.</p>
         </div>
 
         <div class="glass-card" style="padding: 1.5rem;">
@@ -2266,7 +1835,7 @@
       <h2 class="section-title">End-to-End Data Pipeline</h2>
       <p class="section-desc">
         Watch how telemetry travels from constellation satellites down through the SeaLink edge tracker, 
-        via Starlink beam, into the B-Trac cloud and directly onto the vessel owner’s dashboard.
+        via Starlink beam, into the SeaLink Cloud and directly onto the vessel owner’s dashboard.
       </p>
 
       <!-- Visual Interactive Pipeline -->
@@ -2297,7 +1866,7 @@
           <div class="arch-node" id="arch-node-4">
             <div style="font-size: 1.8rem; margin-bottom: 0.5rem;">🖥️</div>
             <div style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--cyan-primary);">LAYER 04</div>
-            <div style="font-weight: 700; color: #fff; margin-top: 0.25rem;">B-Trac VTS Backend</div>
+            <div style="font-weight: 700; color: #fff; margin-top: 0.25rem;">SeaLink VTS Cloud</div>
             <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.25rem;">MQTT ingest, geofence evaluator, alerts & DB</div>
           </div>
 
@@ -2995,10 +2564,10 @@
       <!-- Commercial Pricing Disclaimer Alert Box -->
       <div class="glass-card" style="padding: 1.5rem 2rem; border-left: 4px solid var(--amber-warn); background: rgba(245, 158, 11, 0.05);">
         <div style="font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; color: var(--amber-warn); margin-bottom: 0.35rem;">
-          IMPORTANT COMMERCIAL NOTE FOR MANAGEMENT
+          IMPORTANT COMMERCIAL &amp; PILOT NOTE
         </div>
         <p style="font-size: 0.92rem; color: #e2e8f0; line-height: 1.5;">
-          Final hardware configurations, maritime service eligibility, data economics, and B-Trac distributor reseller terms must be validated during the pilot. 
+          Final hardware configurations, maritime service eligibility, data economics, and commercial satellite service terms must be validated during the pilot. 
           The figures above represent public retail baselines to demonstrate economic feasibility without making contractual pricing commitments.
         </p>
       </div>
@@ -3017,7 +2586,7 @@
       </div>
       <h2 class="section-title">Proposed SeaLink Edge Tracker</h2>
       <p class="section-desc">
-        A rugged, marine-grade IoT edge terminal designed by B-Trac’s internal embedded engineering team. 
+        A rugged, marine-grade IoT edge terminal engineered specifically for offshore fishing vessels. 
         Built to withstand vibration, saline corrosion, high humidity, and erratic vessel generator voltages.
       </p>
 
@@ -3025,7 +2594,7 @@
         <!-- Left: Hardware Rendering Image -->
         <div>
           <div class="glass-card" style="padding: 1rem; border-color: var(--border-active); text-align: center;">
-            <img src="assets/tracker_hardware_concept.jpg" alt="SeaLink by b-Trac Rugged Marine IoT Edge Tracker Industrial Concept" style="width: 100%; border-radius: var(--radius-sm); filter: drop-shadow(0 10px 25px rgba(0,0,0,0.7));">
+            <img src="assets/tracker_hardware_concept.jpg" alt="SeaLink Rugged Marine IoT Edge Tracker Industrial Concept" style="width: 100%; border-radius: var(--radius-sm); filter: drop-shadow(0 10px 25px rgba(0,0,0,0.7));">
             <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 0.5rem 0.25rem 0.5rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-dim);">
               <span>PROTOTYPE SPECIFICATION: VER 1.0</span>
               <span style="color: var(--cyan-primary);">TARGET BUILD: 1–2 WEEKS</span>
@@ -3067,13 +2636,13 @@
         <div>
           <div class="hud-label" style="color: var(--cyan-primary);">ENGINEERING VELOCITY</div>
           <div style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: #fff;">
-            Internal Prototype Target: 1–2 Weeks
+            Prototype Readiness Target: 1–2 Weeks
           </div>
           <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.25rem;">
-            Our embedded team already possesses compatible MCUs, GNSS modules, and test benches in Dhaka ready for bench validation.
+            Built on proven industrial MCUs and multi-constellation GNSS modules for rapid bench validation and marine field readiness.
           </p>
           <p style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.35rem; font-style: italic;">
-            *Initial internal prototype estimate subject to engineering validation (not a commercial delivery commitment).
+            *Initial prototype timeline subject to engineering validation and marine field testing.
           </p>
         </div>
         <a href="#gtm" class="btn-primary" style="padding: 0.65rem 1.25rem; font-size: 0.85rem;">View Pilot Plan</a>
@@ -3275,7 +2844,7 @@
           <div class="glass-card" style="padding: 1.5rem; border-left: 4px solid #34d399;">
             <div class="hud-label" style="color: #34d399;">RECURRING MONTHLY REVENUE (MRR)</div>
             <h4 style="font-size: 1.15rem; color: #fff; margin: 0.25rem 0 0.5rem 0;">Platform Subscription & Satellite Backhaul</h4>
-            <p style="font-size: 0.85rem;">B-Trac VTS cloud access, geofence monitoring, SMS/push alert engine, Starlink data package, and 24/7 technical helpdesk.</p>
+            <p style="font-size: 0.85rem;">SeaLink VTS cloud access, geofence monitoring, SMS/push alert engine, Starlink data package, and 24/7 technical helpdesk.</p>
           </div>
 
           <div class="glass-card" style="padding: 1.5rem; border-left: 4px solid var(--amber-warn);">
@@ -3311,7 +2880,7 @@
           <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--cyan-primary); margin-bottom: 0.35rem;">PHASE 01</div>
           <h3 style="font-size: 1.15rem; color: #fff; margin-bottom: 0.5rem;">Build & Validate</h3>
           <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
-            Build edge tracker prototype (1–2 weeks), bench test GNSS & Wi-Fi, integrate MQTT ingest with existing B-Trac VTS backend.
+            Build edge tracker prototype (1–2 weeks), bench test GNSS & Wi-Fi, integrate MQTT ingest with the SeaLink VTS cloud backend.
           </p>
           <div class="stat-sublabel" style="color: var(--cyan-primary);">Zero field disruption</div>
         </div>
@@ -3329,7 +2898,7 @@
           <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #34d399; margin-bottom: 0.35rem;">PHASE 03</div>
           <h3 style="font-size: 1.15rem; color: #fff; margin-bottom: 0.5rem;">Commercial Launch</h3>
           <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
-            Equip B-Trac sales teams with demonstration tablets. Show owners real vessels operating 100+ km offshore in real time.
+            Equip coastal field teams with demonstration tablets. Show owners real vessels operating 100+ km offshore in real time.
           </p>
           <div class="stat-sublabel" style="color: #34d399;">Demonstration-Led Sales</div>
         </div>
@@ -3572,34 +3141,33 @@
       <div class="glass-card" style="padding: 4rem 3rem; border: 2px solid var(--cyan-primary); background: radial-gradient(circle at center, rgba(0, 242, 255, 0.1) 0%, rgba(6, 14, 30, 0.98) 100%); box-shadow: var(--shadow-card), 0 0 50px rgba(0, 242, 255, 0.25);">
         
         <div style="text-align: center; max-width: 920px; margin: 0 auto;">
-          <span class="badge-pill" style="margin-bottom: 1.5rem; font-size: 0.85rem;">Executive Decision Point</span>
+          <span class="badge-pill" style="margin-bottom: 1.5rem; font-size: 0.85rem;">Pilot &amp; Launch Readiness</span>
           
           <h2 style="font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 800; color: #fff; line-height: 1.15; margin-bottom: 1.5rem;">
-            The Decision Isn’t Whether We Can Build It.<br>
-            <span style="color: var(--cyan-primary);">The Decision Is Whether We Should Validate the Market Now.</span>
+            The Technology Is Proven.<br>
+            <span style="color: var(--cyan-primary);">Now Is the Time to Validate SeaLink at Sea.</span>
           </h2>
 
           <p style="font-size: 1.2rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 2.5rem;">
-            B-Trac already has the tracking platform, the sales team, the engineering talent, and the satellite connectivity capability. 
-            The barrier to experimentation is unusually low.
+            With LEO satellite connectivity available in Bangladesh, proven embedded IoT components, and over 30,000 addressable fishing vessels operating offshore, the path to pilot validation is clear and capital-efficient.
           </p>
 
           <div class="grid-2" style="text-align: left; margin-bottom: 3rem; gap: 2rem;">
             <div style="background: rgba(3, 7, 18, 0.8); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1.5rem;">
-              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #34d399; margin-bottom: 0.5rem;">WHAT B-TRAC ALREADY OWNS:</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #34d399; margin-bottom: 0.5rem;">WHAT SEALINK DELIVERS:</div>
               <ul style="list-style: none; font-size: 0.9rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.5rem;">
-                <li>✓ Full VTS cloud platform & map UI</li>
-                <li>✓ Starlink business capability in Bangladesh</li>
-                <li>✓ Embedded hardware engineering team</li>
-                <li>✓ National corporate sales & field support</li>
+                <li>✓ Cloud-native maritime VTS &amp; live tactical map</li>
+                <li>✓ Starlink LEO deep-sea satellite integration</li>
+                <li>✓ Rugged IP67 offline-first marine edge tracker</li>
+                <li>✓ Modular 4-tier upgrade ladder (Track → CrewConnect)</li>
               </ul>
             </div>
 
             <div style="background: rgba(3, 7, 18, 0.8); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1.5rem;">
-              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--cyan-primary); margin-bottom: 0.5rem;">WHAT IS REQUIRED TO VALIDATE:</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--cyan-primary); margin-bottom: 0.5rem;">WHAT THE PILOT VALIDATES:</div>
               <ul style="list-style: none; font-size: 0.9rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.5rem;">
-                <li>⚡ Build 1–2 week Edge Tracker prototype</li>
-                <li>⚡ Validate 10–20 vessel controlled pilot</li>
+                <li>⚡ Complete 1–2 week Edge Tracker prototype</li>
+                <li>⚡ Validate 10–20 vessel controlled deep-sea pilot</li>
                 <li>⚡ Confirm Starlink maritime data economics</li>
                 <li>⚡ Measure willingness-to-pay before full rollout</li>
               </ul>
@@ -3608,9 +3176,9 @@
 
           <!-- The Final Recommendation Action -->
           <div style="background: rgba(0, 242, 255, 0.08); border: 1px solid var(--cyan-primary); border-radius: var(--radius-md); padding: 2rem; margin-bottom: 2.5rem;">
-            <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--cyan-primary); margin-bottom: 0.5rem;">RECOMMENDED ACTION:</div>
+            <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--cyan-primary); margin-bottom: 0.5rem;">NEXT MILESTONE:</div>
             <h3 style="font-size: 2.2rem; font-weight: 800; color: #fff;">
-              Approve SeaLink Prototype + Controlled Pilot
+              Launch SeaLink Prototype + Controlled Pilot
             </h3>
             <p style="font-size: 0.95rem; color: var(--text-dim); margin-top: 0.5rem;">
               (Not a premature nationwide launch commitment — a focused, data-driven validation gate)
@@ -3648,21 +3216,14 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00f2ff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>
             </div>
             <div style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 700; color: #fff;">
-              SeaLink <span style="font-weight: 400; color: var(--text-dim);">by</span> <span style="color: var(--cyan-primary);">b-Trac</span>
+              Sea<span style="color: var(--cyan-primary);">Link</span>
             </div>
           </div>
           
           <p style="font-size: 0.88rem; color: var(--text-dim); line-height: 1.6; max-width: 580px; margin-bottom: 1.5rem;">
-            <strong>From tracking vehicles on land to connecting vessels in the deep sea.</strong><br>
-            Internal concept proposal by B-Trac Solutions Ltd. Embedded Systems & IoT Group.
+            <strong>Further together at sea — connecting offshore vessels beyond mobile networks.</strong><br>
+            Independent maritime tracking, safety, satellite communication, and IoT platform.
           </p>
-
-          <div style="margin-top: 1.25rem; display: flex; flex-direction: column; gap: 0.4rem;">
-            <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em;">
-              POWERED BY:
-            </div>
-            <img src="assets/btrac_solutions_logo_cropped.png" alt="B-Trac Solutions" style="height: 36px; width: auto; max-width: 170px; object-fit: contain; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.5));">
-          </div>
         </div>
 
         <!-- Academic & Industry Sources References -->
@@ -3687,12 +3248,12 @@
       <!-- Legal Disclaimers -->
       <div style="border-top: 1px solid var(--border-subtle); padding-top: 2rem; font-size: 0.72rem; color: var(--text-dim); line-height: 1.5;">
         <p>
-          <strong>CONFIDENTIAL INTERNAL SUBMISSION:</strong> SeaLink is currently an internal product concept proposal. 
+          <strong>PRODUCT PREVIEW NOTICE:</strong> SeaLink is currently in prototype and pilot validation stage. 
           Final hardware specifications, commercial pricing, Starlink maritime service eligibility, and regulatory compliance are subject to engineering and pilot validation. 
           Simulated telemetry datasets, fictional crew profiles, and deep sea coordinates are for demonstration purposes only.
         </p>
         <p style="margin-top: 0.5rem;">
-          © 2026 B-Trac Solutions Ltd. All rights reserved.
+          © 2026 SeaLink. All rights reserved.
         </p>
       </div>
 
@@ -3703,7 +3264,7 @@
   <div class="modal-overlay" id="approval-modal" onclick="closeApprovalModal(event)">
     <div class="modal-content" onclick="event.stopPropagation()" style="max-width: 580px; border-color: var(--cyan-primary); box-shadow: 0 0 50px rgba(0,242,255,0.25);">
       <button class="modal-close-btn" onclick="closeApprovalModal()">&times;</button>
-      <div class="hud-label" style="color: var(--cyan-primary);">EXECUTIVE DECISION GATE • PHASE 1 VALIDATION</div>
+      <div class="hud-label" style="color: var(--cyan-primary);">PILOT VALIDATION • PHASE 1 GATE</div>
       <h3 style="font-size: 1.5rem; color: #fff; margin: 0.5rem 0 1rem 0;">Confirm SeaLink Pilot Validation Gate</h3>
       
       <div style="background: rgba(3, 7, 18, 0.7); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1.25rem; margin-bottom: 1.25rem;">
@@ -3712,7 +3273,7 @@
           <li><strong>Fleet Scope:</strong> 10–20 deep-sea commercial fishing vessels (Chattogram/Cox's Bazar).</li>
           <li><strong>Duration:</strong> 60–90 days real ocean trial under active monsoon conditions.</li>
           <li><strong>Objective:</strong> Prove Starlink backhaul latency, offline flash sync, & willingness-to-pay.</li>
-          <li><strong>Investment:</strong> Minimal prototype CAPEX leveraging existing B-Trac VTS infrastructure.</li>
+          <li><strong>Investment:</strong> Lean prototype CAPEX focused on marine hardware &amp; cloud telemetry validation.</li>
         </ul>
       </div>
 
@@ -3772,8 +3333,8 @@
        ========================================================================== */
     const SEALINK_CONFIG = {
       productName: "SeaLink",
-      brand: "b-Trac",
-      company: "B-Trac Solutions Ltd.",
+      brand: "SeaLink",
+      tagline: "Further Together at Sea",
       vesselCount: 30317,
       crewCount: 273819,
       voyageDays: "15–30",
@@ -4111,7 +3672,7 @@
             <b style="color: #ef4444; font-size: 13px;">🚨 EMERGENCY SOS BROADCAST</b><br>
             <b>Deep Sea Fix:</b> 19.8520° N, 90.4180° E (115.4 NM offshore)<br>
             <span style="color: #f59e0b;">Tactile Switch Activated • Priority Packet Stream</span><br>
-            <b>Dispatched to B-Trac Maritime Operations</b>
+            <b>Dispatched to SeaLink Maritime Operations</b>
           </div>
         `);
       }
@@ -4598,232 +4159,13 @@
     });
 
     /* ==========================================================================
-       13. CONFIDENTIAL SECURITY GATEWAY & WEBCRYPTO VERIFICATION
+       13. GSAP SCROLLTRIGGER REVEAL ANIMATIONS & LIFECYCLE
        ========================================================================== */
-    const GATE_HASH_TARGET = '121418ff083d1fd95c4a0cacb06f0047c085b07c24c2350d64a3977b851b5123';
-    const GATE_SALT = 'btrac_sealink_sec_gate_2026_q1';
-    const DOMAIN_HASH_TARGET = '6af9dc6824037ad6c18f36387a49df85cfe7e9192c4b7d46ba5a9958952a8f97';
-    const DOMAIN_SALT = 'btrac_domain_salt_2026';
-    let failedGateAttempts = 0;
-    let gateLockoutUntil = 0;
-    let lockoutTimerInterval = null;
-
-    async function verifyCorporateDomain(emailStr) {
-      const atIdx = emailStr.lastIndexOf('@');
-      if (atIdx === -1 || atIdx === 0 || atIdx === emailStr.length - 1) return false;
-      const domain = emailStr.slice(atIdx + 1).trim().toLowerCase();
-      const raw = `${domain}:${DOMAIN_SALT}`;
-      const data = new TextEncoder().encode(raw);
-      const hashBuffer = await crypto.subtle.digest('SHA-256', data);
-      const hash = Array.from(new Uint8Array(hashBuffer)).map(b => b.toString(16).padStart(2, '0')).join('');
-      return hash === DOMAIN_HASH_TARGET;
-    }
-
-    async function computeSecurityHash(ssid, password) {
-      const normalizedSSID = ssid.trim().toUpperCase();
-      const normalizedPassword = password.trim();
-      const rawPayload = `${normalizedSSID}:${normalizedPassword}:${GATE_SALT}`;
-      const encoder = new TextEncoder();
-      const data = encoder.encode(rawPayload);
-      const hashBuffer = await crypto.subtle.digest('SHA-256', data);
-      const hashArray = Array.from(new Uint8Array(hashBuffer));
-      return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
-    }
-
-    function toggleGatePassword() {
-      const pwdInput = document.getElementById('gate-password');
-      const toggleBtn = document.getElementById('pwd-toggle-btn');
-      if (!pwdInput) return;
-      if (pwdInput.type === 'password') {
-        pwdInput.type = 'text';
-        if (toggleBtn) {
-          toggleBtn.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg>';
-        }
-      } else {
-        pwdInput.type = 'password';
-        if (toggleBtn) {
-          toggleBtn.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>';
-        }
-      }
-    }
-
-    function setGateConsole(message, type = 'normal') {
-      const screen = document.getElementById('gate-console');
-      const textSpan = document.getElementById('gate-status-text');
-      if (!screen || !textSpan) return;
-      screen.className = 'gate-terminal-screen';
-      if (type === 'error') screen.classList.add('status-error');
-      if (type === 'success') screen.classList.add('status-success');
-      textSpan.textContent = message;
-    }
-
-    function triggerGateShake() {
-      const card = document.querySelector('.security-terminal-card');
-      if (card) {
-        card.classList.remove('card-shake');
-        void card.offsetWidth;
-        card.classList.add('card-shake');
-      }
-    }
-
-    function startGateLockout(seconds = 60) {
-      gateLockoutUntil = Date.now() + (seconds * 1000);
-      const submitBtn = document.getElementById('gate-submit-btn');
-      if (submitBtn) submitBtn.disabled = true;
-
-      clearInterval(lockoutTimerInterval);
-      lockoutTimerInterval = setInterval(() => {
-        const remaining = Math.ceil((gateLockoutUntil - Date.now()) / 1000);
-        if (remaining <= 0) {
-          clearInterval(lockoutTimerInterval);
-          gateLockoutUntil = 0;
-          failedGateAttempts = 0;
-          if (submitBtn) submitBtn.disabled = false;
-          setGateConsole('LOCKOUT EXPIRED. YOU MAY RETRY CREDENTIALS.');
-        } else {
-          setGateConsole(`SYSTEM RATE-LIMITED: 5 FAILED ATTEMPTS. RETRY IN ${remaining}s...`, 'error');
-        }
-      }, 1000);
-    }
-
-    async function handleSecuritySubmit(e) {
-      if (e) e.preventDefault();
-
-      if (Date.now() < gateLockoutUntil) {
-        const remaining = Math.ceil((gateLockoutUntil - Date.now()) / 1000);
-        setGateConsole(`SYSTEM LOCKED. PLEASE WAIT ${remaining} SECONDS.`, 'error');
-        playBeep(220, 0.2, 'sawtooth', 0.1);
-        triggerGateShake();
-        return;
-      }
-
-      const emailInput = document.getElementById('gate-email');
-      const ssidInput = document.getElementById('gate-ssid');
-      const pwdInput = document.getElementById('gate-password');
-      const submitBtn = document.getElementById('gate-submit-btn');
-
-      const email = emailInput ? emailInput.value.trim().toLowerCase() : '';
-      const ssid = ssidInput ? ssidInput.value.trim() : '';
-      const pwd = pwdInput ? pwdInput.value.trim() : '';
-
-      // Validate presence of credentials
-      if (!email || !ssid || !pwd) {
-        setGateConsole('ACCESS DENIED: ALL CREDENTIAL FIELDS ARE REQUIRED.', 'error');
-        playBeep(220, 0.2, 'sawtooth', 0.1);
-        triggerGateShake();
-        return;
-      }
-
-      setGateConsole('COMPUTING CRYPTOGRAPHIC DIGEST & VERIFYING CLEARANCE...', 'normal');
-      if (submitBtn) submitBtn.disabled = true;
-
-      try {
-        const [isDomainValid, computedHash] = await Promise.all([
-          verifyCorporateDomain(email),
-          computeSecurityHash(ssid, pwd)
-        ]);
-
-        if (isDomainValid && computedHash === GATE_HASH_TARGET) {
-          // Success!
-          setGateConsole('AUTHENTICATION SUCCESSFUL // ACCESS GRANTED.', 'success');
-          playBeep(880, 0.1, 'sine', 0.08);
-          setTimeout(() => playBeep(1320, 0.18, 'triangle', 0.08), 110);
-
-          // Save session
-          sessionStorage.setItem('sealink_auth_session', 'authenticated_v1');
-
-          setTimeout(() => {
-            unlockPortal();
-          }, 450);
-        } else {
-          // Unified failure with ZERO clues about which field failed
-          failedGateAttempts++;
-          playBeep(220, 0.25, 'sawtooth', 0.1);
-          triggerGateShake();
-
-          if (failedGateAttempts >= 5) {
-            startGateLockout(60);
-          } else {
-            const attemptsLeft = 5 - failedGateAttempts;
-            setGateConsole(`ACCESS DENIED: INVALID OR UNAUTHORIZED CREDENTIALS (${attemptsLeft} ATTEMPTS REMAINING).`, 'error');
-            if (submitBtn) submitBtn.disabled = false;
-          }
-        }
-      } catch (err) {
-        console.error('Crypto error:', err);
-        setGateConsole('CRYPTOGRAPHIC MODULE ERROR. CHECK BROWSER COMPATIBILITY.', 'error');
-        if (submitBtn) submitBtn.disabled = false;
-      }
-    }
-
-    function unlockPortal() {
-      const gate = document.getElementById('security-gate-container');
-      const root = document.getElementById('sealink-app-root');
-      const lockBtn = document.getElementById('auth-lock-btn');
-
-      if (gate) {
-        gate.classList.add('hidden-gate');
-        setTimeout(() => {
-          gate.style.display = 'none';
-        }, 400);
-      }
-
-      if (root) {
-        root.style.display = 'block';
-        void root.offsetWidth;
-        root.style.opacity = '1';
-      }
-
-      if (lockBtn) {
-        lockBtn.style.display = 'inline-flex';
-      }
-
-      // Initialize tactical map and animations
+    window.addEventListener('DOMContentLoaded', () => {
       initTacticalMap();
       if (typeof map !== 'undefined' && map && map.invalidateSize) {
         setTimeout(() => map.invalidateSize(), 200);
       }
-
-      if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-        ScrollTrigger.refresh();
-      }
-    }
-
-    function lockPortal() {
-      sessionStorage.removeItem('sealink_auth_session');
-      window.location.reload();
-    }
-
-    function checkAuthSessionOnLoad() {
-      const isAuth = sessionStorage.getItem('sealink_auth_session');
-
-      if (isAuth === 'authenticated_v1') {
-        unlockPortal();
-      } else {
-        const root = document.getElementById('sealink-app-root');
-        const gate = document.getElementById('security-gate-container');
-        const lockBtn = document.getElementById('auth-lock-btn');
-        if (root) {
-          root.style.display = 'none';
-          root.style.opacity = '0';
-        }
-        if (gate) {
-          gate.style.display = 'flex';
-          gate.classList.remove('hidden-gate');
-        }
-        if (lockBtn) {
-          lockBtn.style.display = 'none';
-        }
-        const emailInput = document.getElementById('gate-email');
-        if (emailInput) setTimeout(() => emailInput.focus(), 300);
-      }
-    }
-
-    /* ==========================================================================
-       14. GSAP SCROLLTRIGGER REVEAL ANIMATIONS & LIFECYCLE
-       ========================================================================== */
-    window.addEventListener('DOMContentLoaded', () => {
-      checkAuthSessionOnLoad();
 
       if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
         gsap.registerPlugin(ScrollTrigger);

@@ -1,4 +1,4 @@
-# SeaLink by b-Trac 🌊⚓
+# SeaLink 🌊⚓
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00f2ff?style=for-the-badge&logo=github)](https://squirrelbd.github.io/SeaLink/)
 [![Platform](https://img.shields.io/badge/Platform-Maritime_IoT_&_VTS-0b192e?style=for-the-badge&logo=satellite)](https://github.com/Squirrelbd/SeaLink)
@@ -21,10 +21,10 @@
 
 Bangladesh's Department of Fisheries registers over **30,300+ mechanized and commercial fishing vessels** manned by more than **270,000 crew members**. As these vessels travel 50–120+ km offshore into the Bay of Bengal, conventional GSM/cellular networks drop completely.
 
-**SeaLink by b-Trac** bridges this deep-sea connectivity chasm by integrating:
+**SeaLink** bridges this deep-sea connectivity chasm by integrating:
 1. **Ruggedized Edge Marine Trackers** with offline flash telemetry logging.
 2. **Low Earth Orbit (LEO) Satellite Backhaul** (Starlink Maritime) paired with cost-effective cellular fallback.
-3. **B-Trac’s Centralized VTS Cloud Infrastructure** to deliver continuous location tracking, SOS distress dispatch, operational VoIP/messaging, on-demand deck surveillance, and controlled crew internet.
+3. **SeaLink’s Centralized Maritime VTS Cloud Infrastructure** to deliver continuous location tracking, SOS distress dispatch, operational VoIP/messaging, on-demand deck surveillance, and controlled crew internet.
 
 ---
 
@@ -89,7 +89,7 @@ graph TD
     end
 
     subgraph Cloud & Shore Operations
-        GroundStation ==> Cloud[b-Trac VTS Cloud Platform]
+        GroundStation ==> Cloud[SeaLink VTS Cloud Platform]
         Towers -.-> Cloud
         Cloud --> DB[(Secure Fleet Telemetry Database)]
         Cloud --> AlertEngine[Automated SOS & Geofence Engine]
@@ -164,4 +164,4 @@ Install the **Live Server** extension, right-click `index.html`, and select **Op
 ## 📄 License & Confidentiality
 
 * **Software / Web Application**: Distributed under the [MIT License](LICENSE) or organization-approved license.
-* **Proprietary Notice**: SeaLink concept, hardware designs, and internal commercial projections are proprietary to **b-Trac Solutions Ltd.**
+* **Proprietary Notice**: SeaLink product concept, hardware designs, and commercial projections are proprietary to **SeaLink**.
